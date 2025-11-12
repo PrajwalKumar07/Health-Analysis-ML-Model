@@ -38,7 +38,7 @@ This project analyzes key health features such as age, blood pressure, cholester
 
 ---
 
-## 🧪 Example Prediction
+
 
 ## 🧪 Example Output
 - Predicted Probability: 0.85
